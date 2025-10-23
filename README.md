@@ -19,7 +19,7 @@ In this guidance, we provide a step-by-step guide with all the building blocks f
 
 ### Architecture
 
-![Architecture] (RAG-Architecture.png)
+![Architecture](RAG-Architecture.png)
 
 ### How It Works
 
