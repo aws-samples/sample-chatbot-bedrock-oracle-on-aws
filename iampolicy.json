@@ -1,0 +1,42 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "AllowBedrockInvoke",
+            "Effect": "Allow",
+            "Action": [
+                "bedrock:InvokeModel",
+                "bedrock:InvokeModelWithResponseStream"
+            ],
+            "Resource": "*"
+        },
+        {
+            "Sid": "AllowBedrockModelListing",
+            "Effect": "Allow",
+            "Action": [
+                "bedrock:ListFoundationModels"
+            ],
+            "Resource": "*"
+        },
+        {
+            "Sid": "AllowSageMakerStudioDiscovery",
+            "Effect": "Allow",
+            "Action": [
+                "sagemaker:ListDomains",
+                "sagemaker:ListUserProfiles",
+                "sagemaker:ListApps",
+                "sagemaker:DescribeDomain",
+                "sagemaker:DescribeUserProfile"
+            ],
+            "Resource": "*"
+        },
+        {
+            "Sid": "AllowSageMakerStudioPresignedUrls",
+            "Effect": "Allow",
+            "Action": [
+                "sagemaker:CreatePresignedDomainUrl"
+            ],
+            "Resource": "*"
+        }
+    ]
+}
