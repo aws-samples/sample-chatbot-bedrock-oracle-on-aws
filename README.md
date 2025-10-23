@@ -19,6 +19,8 @@ In this guidance, we provide a step-by-step guide with all the building blocks f
 
 ### Architecture
 
+![Architecture] (source/RAG-Architecture.png)
+
 ### How It Works
 
 1. **Data Ingestion (PDF in this demo)**: Ingest PDFs into the app, which reads them and extract their text content. 
