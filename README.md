@@ -76,6 +76,6 @@ streamlit run odbapp.py --server.port 8080
 When no longer required make sure to delete the resources provisioned for this testing so that you don’t encounter charges for them. You can manually delete the Streamlit application and EC2 instance along with Oracle AI Database 26ai on Exadata database service if not used.
 
 ## Authors
-- Sharath Chandra Kampili
-- Yamuna Palasamudram
-- Archana Sharma
+- [Sharath Chandra Kampili](https://github.com/kampilis)
+- [Yamuna Palasamudram](https://github.com/palasams)
+- [Archana Sharma](https://github.com/arcshar)
