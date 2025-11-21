@@ -1,4 +1,4 @@
-# Accelerate generative AI RAG use cases using Oracle AI Database 26ai vector capabilities in Oracle Database@AWS
+# Accelerate generative AI RAG use cases using Amazon Bedrock and Oracle AI Database 26ai vector capabilities in Oracle Database@AWS
 
 1. [Overview](#Overview)
     - [Architecture](#architecture)
