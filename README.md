@@ -37,7 +37,6 @@ In this guidance, we provide a step-by-step guide with all the building blocks f
 
 ```bash
 git clone https://github.com/aws-samples/sample-chatbot-bedrock-oracle-on-aws
-cd ./sample-chatbot-bedrock-oracle-on-aws
 ```
 
 #### 2. Navigate to the folder where you cloned the repository
